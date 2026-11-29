@@ -1,4 +1,4 @@
-/* sched.h - workers, their free slots, and the scheduling policy.
+/* scheduler.h - workers, their free slots, and the scheduling policy.
  * Owner: Xidoyatov Komil (Scheduler & policy, team leader).
  *
  * Policy: priority with aging.
@@ -11,8 +11,8 @@
  * All messages to workers are sent with jobs_mx held, so two threads never
  * write to the same worker socket at the same time.
  */
-#ifndef SCHED_H
-#define SCHED_H
+#ifndef SCHEDULER_H
+#define SCHEDULER_H
 
 #include "jobs.h"
 

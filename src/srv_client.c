@@ -21,7 +21,7 @@
 
 #include "jobs.h"
 #include "proto.h"
-#include "sched.h"
+#include "scheduler.h"
 #include "srv_client.h"
 
 void handle_client(int fd, char *line)

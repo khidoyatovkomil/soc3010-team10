@@ -7,7 +7,7 @@
 CC      = gcc
 CFLAGS  = -Wall -Wextra -g -pthread
 
-SERVER_SRC = src/server.c src/srv_client.c src/sched.c src/jobs.c src/proto.c
+SERVER_SRC = src/server.c src/srv_client.c src/scheduler.c src/jobs.c src/proto.c
 WORKER_SRC = src/worker.c src/proto.c
 CLIENT_SRC = src/client.c src/proto.c
 HEADERS    = $(wildcard src/*.h)

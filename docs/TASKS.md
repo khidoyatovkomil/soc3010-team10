@@ -5,7 +5,7 @@ Fair: 21–25 December, online, every member in the call **with camera on** (abs
 Slot booking: 14–18 December on eClass.
 
 Each file in `src/` starts with a TODO list for its owner. The interfaces between us are
-fixed in the headers (`jobs.h`, `sched.h`, `proto.h`, `srv_client.h`) and in
+fixed in the headers (`jobs.h`, `scheduler.h`, `proto.h`, `srv_client.h`) and in
 `docs/protocol.md` — **do not change a header or the protocol without telling the team.**
 
 ## Milestones
@@ -38,10 +38,10 @@ Likely questions: *"A client dies half way through a submit — where does your 
 
 ## 2. Xidoyatov Komil — Scheduler and policy (leader)
 
-Files: `src/server.c` (skeleton works: threads, routing, reports, SIGTERM), `src/sched.c/.h`.
+Files: `src/server.c` (skeleton works: threads, routing, reports, SIGTERM), `src/scheduler.c/.h`.
 
-1. `sched.c`: worker table (`workers_add/remove/slot_free`, `worker_send_kill`).
-2. `sched_pick()`: FIFO first, then **priority with aging** (see `sched.h`).
+1. `scheduler.c`: worker table (`workers_add/remove/slot_free`, `worker_send_kill`).
+2. `sched_pick()`: FIFO first, then **priority with aging** (see `scheduler.h`).
 3. `sched_dispatch()`: fill free slots, one trace line per decision (it goes into the report).
 4. Leader: merge PRs, run the weekly meeting, keep the milestones.
 

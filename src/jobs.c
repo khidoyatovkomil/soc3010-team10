@@ -23,7 +23,7 @@
 
 #include "jobs.h"
 #include "journal.h"
-#include "sched.h"
+#include "scheduler.h"
 
 pthread_mutex_t jobs_mx = PTHREAD_MUTEX_INITIALIZER;
 

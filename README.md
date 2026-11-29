@@ -11,7 +11,7 @@ picks the next one with its scheduling policy, and workers on other machines run
 | # | Component | Owner | Student ID | Files |
 |---|---|---|---|---|
 | 1 | Protocol and client | Rustamova Feruzaxon | U2410213 | `docs/protocol.md`, `src/proto.c/.h`, `src/client.c`, `src/srv_client.c/.h` |
-| 2 | Scheduler and policy | Xidoyatov Komil | U2410278 | `src/server.c`, `src/sched.c/.h` |
+| 2 | Scheduler and policy | Xidoyatov Komil | U2410278 | `src/server.c`, `src/scheduler.c/.h` |
 | 3 | Worker and limits | Umarov Alisher | U2410258 | `src/worker.c` |
 | 4 | Durability and recovery | Usmanxodjayev Anvarxon | U2410260 | `src/jobs.c/.h` (job table, states, cancel, journal) |
 | 5 | Operations and report (with testing and load) | Xen Andrey | U2410277 | `Makefile`, `README.md`, `.gitignore`, `tests/`, `report.pdf` |

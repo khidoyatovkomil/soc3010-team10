@@ -25,7 +25,7 @@
 #include "common.h"
 #include "proto.h"
 #include "jobs.h"
-#include "sched.h"
+#include "scheduler.h"
 #include "srv_client.h"
 
 static int listen_fd = -1;

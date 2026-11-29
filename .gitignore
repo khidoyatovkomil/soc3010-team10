@@ -1,0 +1,15 @@
+# the three executables (built by make)
+/server
+/worker
+/client
+
+# runtime state: never in the repository
+jobs.log
+out/
+
+# test leftovers and editors
+tests/tmp/
+*.o
+.vscode/
+.idea/
+*.swp

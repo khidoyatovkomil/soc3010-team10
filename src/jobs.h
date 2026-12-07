@@ -77,7 +77,8 @@ void job_output_path(const job_t *j, char *buf, size_t size);
 void job_finish(job_t *j, state_t st, int code, const char *out, size_t n);
 
 /* cancel: QUEUED -> CANCELLED; RUNNING -> CANCELLED and its worker is told
- * to kill it (worker_send_kill). Returns 0 = now CANCELLED, 1 = already final. */
+ * to kill it (worker_send_kill). Returns 0 = now CANCELLED, 1 = already final,
+ * -1 = the journal line could not be written (nothing changed). */
 int job_cancel(job_t *j);
 
 /* Worker w is gone: every job RUNNING on it goes back to QUEUED. */
